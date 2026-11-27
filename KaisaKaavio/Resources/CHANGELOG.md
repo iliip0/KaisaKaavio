@@ -2,6 +2,11 @@
 
 Tämä dokumentti sisältää ytimekkään kuvauksen mitä muutoksia ohjelman versiot sisältävät verrattuna aiempiin versioihin,
 
+## Versio 1.0.0.54		(julkaistu 27.11.2026)
+
+* Korjattu pisimmät sarjat niin, että näkyy tuloksissa vaikka sisältäisi tekstiä, esim "60ap"
+* Laitettu ottelupöytäkirjojen tulostusnappula näkymään myös viikkokisassa
+
 ## Versio 1.0.0.53		(julkaistu 14.11.2026)
 
 * Bugikorjauksia Yt-klubimestaruuskisa-moodiin.

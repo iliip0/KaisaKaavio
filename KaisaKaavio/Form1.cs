@@ -886,8 +886,8 @@ namespace KaisaKaavio
 
             this.rankingJaKilpailuKutsuSplitContainer.Panel1Collapsed = !this.kilpailu.KilpailuOnViikkokisa;
             this.rankingJaKilpailuKutsuSplitContainer.Panel2Collapsed = this.kilpailu.KilpailuOnViikkokisa;
-            
-            this.tulostaToolStripMenuItem.Visible = !this.kilpailu.KilpailuOnViikkokisa;
+
+            this.tulostaToolStripMenuItem.Visible = true;// !this.kilpailu.KilpailuOnViikkokisa;
 
             this.osMaksuYlaLabel.Visible = this.kilpailu.KilpailuOnViikkokisa;
             this.osMaksuYlalabel2.Visible = this.kilpailu.KilpailuOnViikkokisa;
