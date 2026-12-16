@@ -7029,7 +7029,7 @@ namespace KaisaKaavio
             try
             {
                 var kierrokset = this.kilpailu.Pelit
-                    .Where(x => x.Tilanne == PelinTilanne.Kaynnissa || x.Tilanne == PelinTilanne.Pelattu)
+                    .Where(x => x.Tilanne == PelinTilanne.Pelattu)
                     .Select(x => x.Kierros);
 
                 int kierros = kierrokset.Any() ? kierrokset.Max() : 1;
