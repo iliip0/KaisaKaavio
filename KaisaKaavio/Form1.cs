@@ -2418,7 +2418,7 @@ namespace KaisaKaavio
                     }
                     else
                     {
-                        this.kilpailu.PeruutaArvonta();
+                        //this.kilpailu.PeruutaArvonta();
                         //this.pelitDataGridView.Rows.Clear();
 
                         MessageBox.Show(
@@ -7034,12 +7034,12 @@ namespace KaisaKaavio
 
                 int kierros = kierrokset.Any() ? kierrokset.Max() : 1;
 
-                bool jokuPudonnut = this.kilpailu.Osallistujat
-                    .Where(x => x.Id > 0)
-                    .Any(x => !this.kilpailu.Mukana(x));
+                //var pudonneet = this.kilpailu.Osallistujat
+                //    .Where(x => x.Id > 0 && !this.kilpailu.Mukana(x));
+                //int p
 
                 this.tuplakaavioLoppuunAstiToolStripMenuItem.Checked = this.kilpailu.KaavioTyyppi == KaavioTyyppi.TuplaKaavio;
-                this.tuplakaavioLoppuunAstiToolStripMenuItem.Enabled = !jokuPudonnut;
+                this.tuplakaavioLoppuunAstiToolStripMenuItem.Enabled = true;// !jokuPudonnut;
 
                 this.pudotuspelit2kierroksestaAlkaenToolStripMenuItem.Checked = this.kilpailu.KaavioTyyppi == KaavioTyyppi.Pudari2Kierros;
                 this.pudotuspelit2kierroksestaAlkaenToolStripMenuItem.Enabled = kierros < 3;
