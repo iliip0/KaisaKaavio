@@ -1076,6 +1076,11 @@ namespace KaisaKaavio
                     return id == Id1;
                 }
 
+                if (havisi1 && havisi2)
+                {
+                    return true;
+                }
+
                 if (havisi1)
                 {
                     return id == Id1;

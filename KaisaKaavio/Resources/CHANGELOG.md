@@ -2,6 +2,11 @@
 
 Tämä dokumentti sisältää ytimekkään kuvauksen mitä muutoksia ohjelman versiot sisältävät verrattuna aiempiin versioihin,
 
+## Versio 1.0.0.55		(työn alla)
+
+* Bugikorjaus. Aiemmin kaavio tyhjeni mikäli jälkiarvonnassa tapahtui virhe
+* Sallittu kaaviotyypin vaihtaminen "tuplakaavioksi loppuun asti" missä vaiheessa kisaa tahansa
+
 ## Versio 1.0.0.54		(julkaistu 27.11.2026)
 
 * Korjattu pisimmät sarjat niin, että näkyy tuloksissa vaikka sisältäisi tekstiä, esim "60ap"

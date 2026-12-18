@@ -4,6 +4,7 @@ Tämä dokumentti sisältää ytimekkään kuvauksen mitä muutoksia ohjelman ve
 
 ## Versio 1.0.0.55		(työn alla)
 
+* Bugikorjaus. Haku ei toiminut jos jossain pelissä molemmat pelaajat merkittiin hävinneeksi
 * Bugikorjaus. Aiemmin kaavio tyhjeni mikäli jälkiarvonnassa tapahtui virhe
 * Sallittu kaaviotyypin vaihtaminen "tuplakaavioksi loppuun asti" missä vaiheessa kisaa tahansa
 
